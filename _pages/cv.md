@@ -11,27 +11,28 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* MSc Robotics @ Sorbonne University, Paris, France. 2026 - 2028
+* BSc Mechanical Engineering @ Sorbonne University, Paris, France. 2023 - 2026
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Student Research Intern @ ISIR (Sorbonne robotics laboratory), Paris, France. Oct. 2025 – Dec. 2025
+  * Studied the control of a planar 3RRR parallel robot and the avoidance of the singularities
+  * Looked at the geometric modeling and determinated the inverse kinematics equations
+  * Discovered and learned the software Dynamixel Wizard 2.0
+  * Created a python simulator to validate the kinematic model and singularities avoidance
+  * 
+* Software Engineer Intern @ A.D.SION Info santé, Montpellier, France. July 2024 - Aug 2024
+  * Developed a news management and publishing software in Python
+  * Allowed full management of the article database for certains users, depending on status inside the entreprise
+  * Used graphical libraries such as tkinter and ttkbootstrap
+  * Strengthened my knowledge of SQL (PostgreSQL), HTML, XML an discovering DBeaver
+  * Discovered how LDAP and FTP servers work and learned to use LdapAdmin and WinSCP
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+Projects 
+======
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
+* à faire
 Skills
 ======
 * Skill 1
@@ -41,6 +42,10 @@ Skills
   * Sub-skill 2.3
 * Skill 3
 
+Scholarship 
+======
+* Awarded the EVLR (Envol vers la réussite) scholarship fund from Sorbonne University.
+<
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
@@ -62,3 +67,4 @@ Teaching
 Service and leadership
 ======
 * Currently signed in to 43 different slack teams
+>
